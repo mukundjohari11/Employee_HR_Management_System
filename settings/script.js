@@ -353,6 +353,13 @@ const HRMS_UI = {
         }
     },
 
+
+
+
+
+
+
+    
     // Toggle Theme
     toggleTheme: function () {
         const isDark = document.body.classList.toggle('dark-theme');
@@ -360,6 +367,58 @@ const HRMS_UI = {
         HRMS_UI.showToast(`Switched to ${isDark ? 'Dark' : 'Light'} Mode`, 'info');
         return isDark;
     },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    
+// toggleTheme: function () {
+//     const isDark = document.body.classList.toggle("dark-theme");
+
+//     alert(isDark ? "Dark Mode Enabled" \\: "Light Mode Enabled");
+
+//     return isDark;
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
     // Attach active state and logout functionality
     initSidebar: function () {
@@ -517,3 +576,19 @@ document.addEventListener('DOMContentLoaded', () => {
     // Initialize
     loadFormValues();
 });
+
+
+
+n
+const res=students.filter((student)=>{
+    return student.age>=18
+
+});
+console.log(res);
+
+
+const result=SVGAnimatedNumberList.map((number)=>{
+return number*2
+})
+
+

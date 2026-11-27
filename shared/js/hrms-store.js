@@ -337,6 +337,7 @@ const HRMS_UI = {
 
         const cancelBtn = backdrop.querySelector('.modal-btn-cancel');
         if (cancelBtn) {
+            
             cancelBtn.onclick = closeModal;
         }
 
@@ -355,6 +356,7 @@ const HRMS_UI = {
 
     // Toggle Theme
     toggleTheme: function () {
+
         const isDark = document.body.classList.toggle('dark-theme');
         HRMS_STORE.saveSettings({ theme: isDark ? 'dark' : 'light' });
         HRMS_UI.showToast(`Switched to ${isDark ? 'Dark' : 'Light'} Mode`, 'info');
@@ -371,8 +373,13 @@ const HRMS_UI = {
             const linkHref = href.toLowerCase();
             if (currentPath.includes('dashboard') && linkHref.includes('dashboard')) {
                 link.classList.add('active');
+
+
+
+
             } else if (currentPath.includes('add-employee') && linkHref.includes('add-employee')) {
                 link.classList.add('active');
+
             } else if (currentPath.includes('employees') && !currentPath.includes('add-employee') && linkHref.includes('employees')) {
                 link.classList.add('active');
             } else if (currentPath.includes('attendance') && linkHref.includes('attendance')) {
